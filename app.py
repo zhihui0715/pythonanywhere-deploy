@@ -3,7 +3,7 @@ from pathlib import Path
 
 from flask import Flask, redirect, render_template, request, url_for
 
-SITE_NAME = "My first PythonAnywhere website"
+SITE_NAME = "Zhi Hui's demo website"
 
 # Full path, because PythonAnywhere does not start the app from this folder.
 DATABASE = Path(__file__).resolve().parent / "demo.db"
