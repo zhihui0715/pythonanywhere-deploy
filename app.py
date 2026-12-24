@@ -8,7 +8,7 @@ SITE_NAME = "Zhi Hui's demo website"
 # Full path, because PythonAnywhere does not start the app from this folder.
 DATABASE = Path(__file__).resolve().parent / "demo.db"
 
-app = Flask(__name__
+app = Flask(__name__)
 
 
 def get_db():
